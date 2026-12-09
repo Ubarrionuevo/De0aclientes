@@ -11,12 +11,12 @@
 ## Páginas
 
 - [De 0 a Clientes (home, español)](https://de0aclientes.com.ar/): qué es el proyecto, cuántos lectores tiene y a qué artículos lleva.
-- [Studio (español)](https://de0aclientes.com.ar/studio): playbook de ventas (USD 30) y servicios para empresas: estrategia GTM (go-to-market) y copywriting/ghostwriting.
+- [Studio (español)](https://de0aclientes.com.ar/studio): playbook de ventas (USD 30) y servicios para empresas: estrategia GTM de contenido (video, escrito) y copywriting/ghostwriting.
 - [Sponsors (español)](https://de0aclientes.com.ar/sponsors): cómo sumarse como sponsor (aporte económico) o partner (herramientas, comunidad, media) y qué se recibe a cambio.
 - [Contacto (español)](https://de0aclientes.com.ar/contact): WhatsApp, X y tiempo de respuesta.
 - [Política de privacidad (español)](https://de0aclientes.com.ar/privacy): cookies, publicidad de Google y derechos del usuario.
 - [De 0 a Clientes (home, English)](https://de0aclientes.com.ar/en/): English version of the home page.
-- [Studio (English)](https://de0aclientes.com.ar/en/studio): sales playbook (USD 30) and B2B services: GTM (go-to-market) strategy and copywriting/ghostwriting.
+- [Studio (English)](https://de0aclientes.com.ar/en/studio): sales playbook (USD 30) and B2B services: GTM content strategy (video, written) and copywriting/ghostwriting.
 - [Sponsors (English)](https://de0aclientes.com.ar/en/sponsors): how to join as a sponsor (funding) or partner (tools, community, media) and what you get in return.
 - [Contact (English)](https://de0aclientes.com.ar/en/contact): WhatsApp, X and response time.
 - [Privacy Policy (English)](https://de0aclientes.com.ar/en/privacy): cookies, Google advertising and user rights.
