@@ -30,10 +30,12 @@
     '/studio': '/en/studio',
     '/contact': '/en/contact',
     '/privacy': '/en/privacy',
+    '/sponsors': '/en/sponsors',
     '/en': '/',
     '/en/studio': '/studio',
     '/en/contact': '/contact',
-    '/en/privacy': '/privacy'
+    '/en/privacy': '/privacy',
+    '/en/sponsors': '/sponsors'
   };
   var targetHref = MAP[path];
 

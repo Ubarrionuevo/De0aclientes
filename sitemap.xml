@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://de0aclientes.com.ar/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://de0aclientes.com.ar/"/>
@@ -14,7 +14,7 @@
 
   <url>
     <loc>https://de0aclientes.com.ar/en/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://de0aclientes.com.ar/en/"/>
@@ -24,62 +24,82 @@
 
   <url>
     <loc>https://de0aclientes.com.ar/studio</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://de0aclientes.com.ar/studio"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de0aclientes.com.ar/en/studio"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/studio"/>
   </url>
 
   <url>
     <loc>https://de0aclientes.com.ar/en/studio</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://de0aclientes.com.ar/en/studio"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://de0aclientes.com.ar/studio"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/studio"/>
   </url>
 
   <url>
     <loc>https://de0aclientes.com.ar/contact</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://de0aclientes.com.ar/contact"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de0aclientes.com.ar/en/contact"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/contact"/>
   </url>
 
   <url>
     <loc>https://de0aclientes.com.ar/en/contact</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://de0aclientes.com.ar/en/contact"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://de0aclientes.com.ar/contact"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/contact"/>
   </url>
 
   <url>
     <loc>https://de0aclientes.com.ar/privacy</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://de0aclientes.com.ar/privacy"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de0aclientes.com.ar/en/privacy"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/privacy"/>
   </url>
 
   <url>
     <loc>https://de0aclientes.com.ar/en/privacy</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://de0aclientes.com.ar/en/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://de0aclientes.com.ar/privacy"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/privacy"/>
+  </url>
+
+  <url>
+    <loc>https://de0aclientes.com.ar/sponsors</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://de0aclientes.com.ar/sponsors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://de0aclientes.com.ar/en/sponsors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/sponsors"/>
+  </url>
+
+  <url>
+    <loc>https://de0aclientes.com.ar/en/sponsors</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://de0aclientes.com.ar/en/sponsors"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://de0aclientes.com.ar/sponsors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://de0aclientes.com.ar/en/sponsors"/>
   </url>
 
 </urlset>

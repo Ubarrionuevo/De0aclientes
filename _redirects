@@ -12,10 +12,12 @@
 /studio.html           /studio        301!
 /contact.html          /contact       301!
 /privacy.html          /privacy       301!
+/sponsors.html          /sponsors      301!
 
 /en/studio.html        /en/studio     301!
 /en/contact.html       /en/contact    301!
 /en/privacy.html       /en/privacy    301!
+/en/sponsors.html       /en/sponsors   301!
 
 # Trailing slash del home en ingles
 /en                    /en/           301!
