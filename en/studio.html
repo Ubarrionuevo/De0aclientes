@@ -1059,9 +1059,10 @@
 .footer-legal a:hover, .footer-legal button:hover { color: var(--ink); text-decoration: underline; }
 
 /* ── SERVICIOS B2B ── */
-.b2b { padding: clamp(64px, 9vw, 110px) 0; border-top: 1px solid #ECECEC; }
+.b2b { padding: clamp(48px, 7vw, 90px) 0 clamp(64px, 9vw, 110px); }
+.offers { border-top: 1px solid #ECECEC; }
 .b2b .label { margin-bottom: 18px; }
-.b2b h2 { font-size: clamp(26px, 5vw, 42px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 14px; max-width: 820px; }
+.b2b h1, .b2b h2 { font-size: clamp(30px, 8vw, 42px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 14px; max-width: 820px; }
 .b2b-intro { font-size: clamp(15px, 2vw, 17px); color: var(--ink-2); line-height: 1.65; max-width: 640px; }
 .b2b-grid { display: grid; gap: 18px; margin-top: 34px; }
 .b2b .card { display: flex; flex-direction: column; }
@@ -1069,7 +1070,8 @@
 .b2b .card ul { flex: 1; }
 .svc-foot { margin-top: 24px; display: flex; flex-direction: column; gap: 14px; }
 .svc-price { font-size: 11.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); }
-.svc-foot .btn-main { width: 100%; max-width: none; }
+.svc-foot .btn-main { width: 100%; max-width: none; font-size: 14px; padding: 16px 18px; gap: 8px; }
+@media (min-width: 721px) { .svc-foot .btn-main { font-size: 15px; padding: 18px 24px; } }
 .b2b-note { margin-top: 26px; font-size: 14px; color: var(--ink-2); line-height: 1.6; max-width: 640px; }
 .b2b-note strong { color: var(--ink); }
 @media (min-width: 721px) { .b2b-grid { grid-template-columns: 1fr 1fr; } }
@@ -1110,6 +1112,48 @@
   </div>
 </nav>
 
+<!-- SERVICIOS B2B -->
+<section class="b2b" id="empresas">
+  <div class="container">
+    <span class="label">For companies · B2B</span>
+    <h1>Services for companies: <span class="hl">go-to-market</span> and copywriting.</h1>
+    <p class="b2b-intro">What I use to land clients, applied to your company. We help you go to market with a clear strategy and write everything your brand needs to sell.</p>
+    <div class="b2b-grid">
+      <article class="card reveal" id="gtm">
+        <h3>GTM content strategy</h3>
+        <p>We help you go to market with content: what to say, in which format and on which channels so your brand wins clients. Video, written or whatever format works best for your company.</p>
+        <ul>
+          <li>What to say: message and topics for your ideal customer</li>
+          <li>Video: ideas, scripts and formats for reels, shorts and YouTube</li>
+          <li>Written: articles, newsletters and LinkedIn and X posts</li>
+          <li>Publishing calendar and channels</li>
+          <li>Metrics to see which content brings you clients</li>
+        </ul>
+        <div class="svc-foot">
+          <span class="svc-price">Custom pricing</span>
+          <a class="btn-main" href="https://wa.me/5493834035119?text=Hi%21%20I%27d%20like%20a%20GTM%20content%20strategy%20proposal%20for%20my%20company." target="_blank" rel="noopener">Request a content proposal <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2h12.172z"/></svg></a>
+        </div>
+      </article>
+      <article class="card reveal" id="copywriting">
+        <h3>Copywriting and ghostwriting</h3>
+        <p>We write for your company or on behalf of its founders, in their voice. Copy built to be read and to sell.</p>
+        <ul>
+          <li>Emails and email sequences</li>
+          <li>Newsletters</li>
+          <li>Articles and blog posts</li>
+          <li>Landing pages and sales pages</li>
+          <li>LinkedIn and X posts</li>
+        </ul>
+        <div class="svc-foot">
+          <span class="svc-price">Custom pricing</span>
+          <a class="btn-main" href="https://wa.me/5493834035119?text=Hi%21%20I%27d%20like%20a%20copywriting%20/%20ghostwriting%20proposal%20for%20my%20company." target="_blank" rel="noopener">Request a copywriting proposal <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2h12.172z"/></svg></a>
+        </div>
+      </article>
+    </div>
+    <p class="b2b-note"><strong>How we work:</strong> message us on WhatsApp about your company and we send you a proposal with scope, timeline and price.</p>
+  </div>
+</section>
+
 <!-- OFERTAS -->
 
 <div class="offers">
@@ -1126,9 +1170,9 @@
             Learn to sell
           </span>
 
-          <h1>
+          <h2>
             Do you know how to sell?
-          </h1>
+          </h2>
 
 <p class="offer-desc">
             I tell you EVERYTHING that worked for me and works for me to
@@ -1170,48 +1214,6 @@
 
 
 
-
-<!-- SERVICIOS B2B -->
-<section class="b2b" id="empresas">
-  <div class="container">
-    <span class="label">For companies · B2B</span>
-    <h2>Services for companies: <span class="hl">go-to-market</span> and copywriting.</h2>
-    <p class="b2b-intro">What I use to land clients, applied to your company. We help you go to market with a clear strategy and write everything your brand needs to sell.</p>
-    <div class="b2b-grid">
-      <article class="card reveal" id="gtm">
-        <h3>GTM content strategy</h3>
-        <p>We help you go to market with content: what to say, in which format and on which channels so your brand wins clients. Video, written or whatever format works best for your company.</p>
-        <ul>
-          <li>What to say: message and topics for your ideal customer</li>
-          <li>Video: ideas, scripts and formats for reels, shorts and YouTube</li>
-          <li>Written: articles, newsletters and LinkedIn and X posts</li>
-          <li>Publishing calendar and channels</li>
-          <li>Metrics to see which content brings you clients</li>
-        </ul>
-        <div class="svc-foot">
-          <span class="svc-price">Custom pricing</span>
-          <a class="btn-main" href="https://wa.me/5493834035119?text=Hi%21%20I%27d%20like%20a%20GTM%20content%20strategy%20proposal%20for%20my%20company." target="_blank" rel="noopener">Request a content proposal <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2h12.172z"/></svg></a>
-        </div>
-      </article>
-      <article class="card reveal" id="copywriting">
-        <h3>Copywriting and ghostwriting</h3>
-        <p>We write for your company or on behalf of its founders, in their voice. Copy built to be read and to sell.</p>
-        <ul>
-          <li>Emails and email sequences</li>
-          <li>Newsletters</li>
-          <li>Articles and blog posts</li>
-          <li>Landing pages and sales pages</li>
-          <li>LinkedIn and X posts</li>
-        </ul>
-        <div class="svc-foot">
-          <span class="svc-price">Custom pricing</span>
-          <a class="btn-main" href="https://wa.me/5493834035119?text=Hi%21%20I%27d%20like%20a%20copywriting%20/%20ghostwriting%20proposal%20for%20my%20company." target="_blank" rel="noopener">Request a copywriting proposal <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2h12.172z"/></svg></a>
-        </div>
-      </article>
-    </div>
-    <p class="b2b-note"><strong>How we work:</strong> message us on WhatsApp about your company and we send you a proposal with scope, timeline and price.</p>
-  </div>
-</section>
 
 <!-- FAQ -->
 <section class="faq">
