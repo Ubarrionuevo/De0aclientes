@@ -19,5 +19,6 @@
 /en/privacy.html       /en/privacy    301!
 /en/sponsors.html       /en/sponsors   301!
 
-# Trailing slash del home en ingles
-/en                    /en/           301!
+# Nota: NO agregar una regla "/en -> /en/". Netlify compara las rutas sin
+# importar la barra final, asi que esa regla tambien coincide con "/en/" y genera
+# un bucle infinito (ERR_TOO_MANY_REDIRECTS). Netlify ya redirige /en a /en/ solo.
