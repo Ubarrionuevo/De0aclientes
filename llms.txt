@@ -31,5 +31,9 @@
 
 ## Contenido editorial
 
-- Los artículos se publican en Substack: https://de0aclientes.substack.com
-- No hay índice de artículos en este dominio todavía; el sitemap solo lista las páginas estáticas.
+- [Índice de artículos](https://de0aclientes.com.ar/articulos/)
+- [Todo lo que aprendí en 2026](https://de0aclientes.com.ar/articulos/todo-lo-que-aprendi-en-2026): Precios, canales, ventas, free trial y mentalidad: todo lo que aprendí en 2026, en una lista para copiar y probar.
+- [Más exposición = más negocio](https://de0aclientes.com.ar/articulos/mas-exposicion-mas-negocio): Di mi primera charla frente a más de 50 personas. El mensaje es simple: exponete más, porque abre clientes y oportunidades.
+- [Vender es la skill más importante y la estás subestimando](https://de0aclientes.com.ar/articulos/vender-es-la-skill-mas-importante): Si sabés vender, nunca te falta trabajo. Por qué la venta es la skill que más estás subestimando y cómo empezar.
+- [Cómo pasé de 0 a +10 clientes desde una provincia lejana y sin "marketing"](https://de0aclientes.com.ar/articulos/como-pase-de-0-a-10-clientes-desde): Sin agencia, sin presupuesto y sin contactos: cómo conseguí mis primeros diez clientes desde una provincia del norte argentino.
+- El newsletter se envía desde Substack: https://de0aclientes.substack.com
